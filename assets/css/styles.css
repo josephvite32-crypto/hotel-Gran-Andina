@@ -1,0 +1,35 @@
+:root{--primary:#1B2A41;--primary-900:#121B2A;--accent:#C8A96A;--bg:#F6F7F9;--text:#222}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; color:var(--text); background:var(--bg)}
+.navbar{background:var(--primary)!important}
+.navbar-brand{color:var(--accent)!important; font-weight:700}
+.navbar-nav .nav-link{color:#fff!important}
+.navbar-nav .nav-link:hover{color:var(--accent)!important}
+.hero{position:relative}
+.hero .carousel-item img{height:68vh; object-fit:cover}
+@media (min-width:992px){ .hero .carousel-item img{height:85vh} }
+.hero .carousel-caption{background:rgba(0,0,0,.45); padding:1rem 1.25rem; border-radius:.5rem}
+.hero .carousel-item::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55));pointer-events:none}
+.hero-thumbs{position:absolute;bottom:1rem;left:50%;transform:translateX(-50%);display:flex;gap:.5rem;z-index:10}
+.hero-thumbs button{width:56px;height:38px;border:2px solid #fff;border-radius:.3rem;overflow:hidden;padding:0;background:transparent;opacity:.75}
+.hero-thumbs button.active,.hero-thumbs button:hover{opacity:1;border-color:var(--accent)}
+.hero-thumbs img{width:100%;height:100%;object-fit:cover}
+.section-title{display:flex;align-items:center;gap:.75rem;margin:2.5rem 0 1rem}
+.section-title .bar{height:4px;width:56px;background:var(--accent);border-radius:999px}
+.section-title h2{margin:0;font-weight:700}
+.room-card img{height:200px;object-fit:cover}
+.price{font-weight:700;color:var(--primary)}
+.badge-promo{background:var(--accent);color:#222;font-weight:600}
+.modal-header{background:var(--primary-900);color:#fff}
+.btn-reservar{--bs-btn-bg:var(--accent);--bs-btn-border-color:var(--accent);--bs-btn-hover-bg:#a88747;--bs-btn-hover-border-color:#a88747;color:#1b1b1b}
+.map-wrapper{border-radius:.75rem;overflow:hidden;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+footer{background:var(--primary-900);color:#e9ecef;padding:1.25rem 0;margin-top:3rem}
+footer a{color:#e9ecef} footer a:hover{color:var(--accent)}
+.promo-card{border:1px solid #e9ecef;border-left:4px solid var(--accent);background:#fff}
+.promo-code{font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; padding:.25rem .5rem; border:1px dashed var(--accent); border-radius:.25rem; background:#fff7e6}
+.promo-apply{white-space:nowrap}
+.promo-badge{background:var(--primary);color:#fff;font-size:.75rem;padding:.25rem .5rem;border-radius:.25rem}
+.highlight{animation: highlightFlash 2.2s ease-in-out 1}
+@keyframes highlightFlash{0%{box-shadow:0 0 0 0 rgba(200,169,106,.9)}50%{box-shadow:0 0 0 12px rgba(200,169,106,.0)}100%{box-shadow:0 0 0 0 rgba(200,169,106,.0)}}
+.login-hero{background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.55)), url('../img/hero/slide1.jpg') center/cover no-repeat; min-height:40vh; display:flex; align-items:center; justify-content:center;}
+.login-card{max-width:460px}

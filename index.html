@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hotel Gran Andina — Inicio</title>
+  <meta name="description" content="Hotel Gran Andina: elegancia andina, confort moderno. Reserva habitaciones y descubre promociones." />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#main">Saltar al contenido</a>
+
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-semibold" href="#inicio">Gran Andina</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain" aria-controls="navMain" aria-expanded="false" aria-label="Menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habitaciones">Habitaciones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#promos">Promociones</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Acceso</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="inicio" class="container-fluid px-0 hero" aria-label="Galería principal del hotel">
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5200" data-bs-touch="true" data-bs-pause="hover" aria-live="polite">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="assets/img/hero/slide1.jpg" class="d-block w-100" alt="Lobby moderno con iluminación cálida">
+            <div class="carousel-caption text-start">
+              <h2 class="display-6 fw-bold">Elegancia Andina</h2>
+              <p>Bienvenido al Gran Andina.</p>
+              <a href="#habitaciones" class="btn btn-outline-light btn-sm mt-1">Ver habitaciones</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/img/hero/slide2.jpg" class="d-block w-100" alt="Piscina panorámica nocturna">
+            <div class="carousel-caption">
+              <h2 class="display-6 fw-bold">Relájate &amp; Disfruta</h2>
+              <p>Amenidades premium para tu confort.</p>
+              <a href="#promos" class="btn btn-outline-light btn-sm mt-1">Ver promociones</a>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="assets/img/hero/slide3.jpg" class="d-block w-100" alt="Suite con vista panorámica a la ciudad">
+            <div class="carousel-caption text-end">
+              <h2 class="display-6 fw-bold">Descanso de otro nivel</h2>
+              <p>Vive la experiencia Gran Andina.</p>
+              <a href="#contacto" class="btn btn-outline-light btn-sm mt-1">Cómo llegar</a>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev" aria-label="Anterior">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next" aria-label="Siguiente">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+        <div class="hero-thumbs" aria-label="Miniaturas del carrusel">
+          <button type="button" data-hero-to="0" class="active" aria-label="Slide 1"><img src="assets/img/hero/slide1_thumb.jpg" alt="Miniatura 1"></button>
+          <button type="button" data-hero-to="1" aria-label="Slide 2"><img src="assets/img/hero/slide2_thumb.jpg" alt="Miniatura 2"></button>
+          <button type="button" data-hero-to="2" aria-label="Slide 3"><img src="assets/img/hero/slide3_thumb.jpg" alt="Miniatura 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="habitaciones" class="container" aria-labelledby="habitacionesTitle">
+      <div class="section-title">
+        <div class="bar" aria-hidden="true"></div>
+        <h2 id="habitacionesTitle">Habitaciones</h2>
+      </div>
+      <div class="row g-4">
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card room-card h-100 shadow-sm" id="room-estandar">
+            <img src="assets/img/rooms/estandar.jpg" class="card-img-top" alt="Habitación estándar con cama queen">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5">Estandar Andina</h3>
+              <p class="price mb-1">S/ 160</p>
+              <span class="badge badge-promo align-self-start mb-3">-10% Lun–Jue</span>
+              <p class="text-muted">Cama queen • 18 m² • Ducha lluvia</p>
+              <button class="btn btn-primary mt-auto w-100" data-bs-toggle="modal" data-bs-target="#modalEstandar">Ver detalles</button>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card room-card h-100 shadow-sm" id="room-superior">
+            <img src="assets/img/rooms/superior.jpg" class="card-img-top" alt="Habitación superior con vista a la ciudad">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5">Superior Vista Ciudad</h3>
+              <p class="price mb-1">S/ 230</p>
+              <span class="badge badge-promo align-self-start mb-3">3×2 fines</span>
+              <p class="text-muted">Cama king • 24 m² • Vista panorámica</p>
+              <button class="btn btn-primary mt-auto w-100" data-bs-toggle="modal" data-bs-target="#modalSuperior">Ver detalles</button>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card room-card h-100 shadow-sm" id="room-suite">
+            <img src="assets/img/rooms/suite.jpg" class="card-img-top" alt="Suite ejecutiva con sala">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5">Suite Ejecutiva</h3>
+              <p class="price mb-1">S/ 350</p>
+              <span class="badge badge-promo align-self-start mb-3">Desayuno + late checkout</span>
+              <p class="text-muted">Cama king • 35 m² • Sala y escritorio</p>
+              <button class="btn btn-primary mt-auto w-100" data-bs-toggle="modal" data-bs-target="#modalSuite">Ver detalles</button>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card room-card h-100 shadow-sm" id="room-deluxe">
+            <img src="assets/img/rooms/deluxe.jpg" class="card-img-top" alt="Habitación familiar dos camas">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5">Deluxe Familiar</h3>
+              <p class="price mb-1">S/ 280</p>
+              <span class="badge badge-promo align-self-start mb-3">Niños gratis &lt; 8 años</span>
+              <p class="text-muted">2 camas dobles • 30 m² • Ideal familias</p>
+              <button class="btn btn-primary mt-auto w-100" data-bs-toggle="modal" data-bs-target="#modalDeluxe">Ver detalles</button>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card room-card h-100 shadow-sm" id="room-panoramica">
+            <img src="assets/img/rooms/panoramica.jpg" class="card-img-top" alt="Suite panorámica con jacuzzi">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5">Suite Panorámica</h3>
+              <p class="price mb-1">S/ 420</p>
+              <span class="badge badge-promo align-self-start mb-3">Vista 180° + jacuzzi</span>
+              <p class="text-muted">Cama king • 40 m² • Baño de lujo</p>
+              <button class="btn btn-primary mt-auto w-100" data-bs-toggle="modal" data-bs-target="#modalPanoramica">Ver detalles</button>
+            </div>
+          </div>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+          <div class="card room-card h-100 shadow-sm" id="room-economica">
+            <img src="assets/img/rooms/economica.jpg" class="card-img-top" alt="Habitación económica">
+            <div class="card-body d-flex flex-column">
+              <h3 class="h5">Habitación Económica</h3>
+              <p class="price mb-1">S/ 120</p>
+              <span class="badge badge-promo align-self-start mb-3">Viajes express</span>
+              <p class="text-muted">Cama simple • 14 m² • Baño privado</p>
+              <button class="btn btn-primary mt-auto w-100" data-bs-toggle="modal" data-bs-target="#modalEconomica">Ver detalles</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="promos" class="container" aria-labelledby="promosTitle">
+      <div class="section-title">
+        <div class="bar" aria-hidden="true"></div>
+        <h2 id="promosTitle">Promociones</h2>
+      </div>
+      <div class="row g-3">
+        <div class="col-12 col-lg-6">
+          <div class="promo-card p-3 rounded d-flex justify-content-between align-items-start">
+            <div>
+              <div class="promo-badge mb-1">Estandar</div>
+              <h3 class="h6 mb-1">-10% Lun–Jue</h3>
+              <p class="mb-2 small text-muted">Válido mínimo 2 noches. No acumulable.</p>
+              <span class="promo-code">ANDINA10</span>
+            </div>
+            <button class="btn btn-sm btn-outline-dark promo-apply" data-apply-promo="room-estandar">Aplicar</button>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="promo-card p-3 rounded d-flex justify-content-between align-items-start">
+            <div>
+              <div class="promo-badge mb-1">Superior</div>
+              <h3 class="h6 mb-1">3×2 Fin de semana</h3>
+              <p class="mb-2 small text-muted">Noches viernes a domingo. Se descuenta la 3ra noche.</p>
+              <span class="promo-code">ANDINA3X2</span>
+            </div>
+            <button class="btn btn-sm btn-outline-dark promo-apply" data-apply-promo="room-superior">Aplicar</button>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="promo-card p-3 rounded d-flex justify-content-between align-items-start">
+            <div>
+              <div class="promo-badge mb-1">Suite</div>
+              <h3 class="h6 mb-1">Desayuno + Late checkout</h3>
+              <p class="mb-2 small text-muted">Salida hasta 14:00 sin costo.</p>
+              <span class="promo-code">ANDINASUITE</span>
+            </div>
+            <button class="btn btn-sm btn-outline-dark promo-apply" data-apply-promo="room-suite">Aplicar</button>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="promo-card p-3 rounded d-flex justify-content-between align-items-start">
+            <div>
+              <div class="promo-badge mb-1">Familiar</div>
+              <h3 class="h6 mb-1">Niños gratis &lt; 8 años</h3>
+              <p class="mb-2 small text-muted">Máx. 2 niños por habitación.</p>
+              <span class="promo-code">ANDINAKIDS</span>
+            </div>
+            <button class="btn btn-sm btn-outline-dark promo-apply" data-apply-promo="room-deluxe">Aplicar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modals for each room with local images -->
+    <div class="modal fade" id="modalEstandar" tabindex="-1" aria-labelledby="modalEstandarLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 id="modalEstandarLabel" class="modal-title">Estandar Andina — S/ 160</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div id="carouselEstandar" class="carousel slide mb-3">
+              <div class="carousel-inner rounded">
+                <div class="carousel-item active"><img src="assets/img/rooms/estandar_1.jpg" class="d-block w-100" alt="Estandar Andina cama"></div>
+                <div class="carousel-item"><img src="assets/img/rooms/estandar_2.jpg" class="d-block w-100" alt="Estandar Andina baño"></div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselEstandar" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselEstandar" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+            </div>
+            <h6>Comodidades</h6>
+            <ul class="feature-list list-unstyled">
+              <li><i class="bi bi-wifi me-2"></i>WiFi alta velocidad</li>
+              <li><i class="bi bi-tv me-2"></i>TV 43" cable</li>
+              <li><i class="bi bi-droplet me-2"></i>Ducha lluvia</li>
+              <li><i class="bi bi-key me-2"></i>Caja de seguridad</li>
+            </ul>
+            <h6 class="mt-2">Políticas</h6>
+            <ul class="small mb-0">
+              <li>Check-in 14:00 • Check-out 12:00</li>
+              <li>No fumadores</li>
+              <li>Cancelación gratis hasta 24 h</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button class="btn btn-reservar" data-room="Estandar Andina" data-price="160">Reservar — S/ 160</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalSuperior" tabindex="-1" aria-labelledby="modalSuperiorLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 id="modalSuperiorLabel" class="modal-title">Superior Vista Ciudad — S/ 230</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div id="carouselSuperior" class="carousel slide mb-3">
+              <div class="carousel-inner rounded">
+                <div class="carousel-item active"><img src="assets/img/rooms/superior_1.jpg" class="d-block w-100" alt="Superior Vista Ciudad habitación"></div>
+                <div class="carousel-item"><img src="assets/img/rooms/superior_2.jpg" class="d-block w-100" alt="Superior Vista Ciudad detalle"></div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselSuperior" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselSuperior" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+            </div>
+            <h6>Comodidades</h6>
+            <ul class="feature-list list-unstyled">
+              <li><i class="bi bi-binoculars me-2"></i>Vista panorámica</li>
+              <li><i class="bi bi-cup-straw me-2"></i>Minibar</li>
+              <li><i class="bi bi-clipboard2-check me-2"></i>Escritorio ergonómico</li>
+              <li><i class="bi bi-clouds me-2"></i>Almohadas hipoalergénicas</li>
+            </ul>
+            <h6 class="mt-2">Políticas</h6>
+            <ul class="small mb-0">
+              <li>Pet friendly (consultar)</li>
+              <li>Pago flexible</li>
+              <li>Cancelación según tarifa</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button class="btn btn-reservar" data-room="Superior Vista Ciudad" data-price="230">Reservar — S/ 230</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalSuite" tabindex="-1" aria-labelledby="modalSuiteLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 id="modalSuiteLabel" class="modal-title">Suite Ejecutiva — S/ 350</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div id="carouselSuite" class="carousel slide mb-3">
+              <div class="carousel-inner rounded">
+                <div class="carousel-item active"><img src="assets/img/rooms/suite_1.jpg" class="d-block w-100" alt="Suite ejecutiva sala"></div>
+                <div class="carousel-item"><img src="assets/img/rooms/suite_2.jpg" class="d-block w-100" alt="Suite ejecutiva dormitorio"></div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselSuite" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselSuite" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+            </div>
+            <h6>Comodidades</h6>
+            <ul class="feature-list list-unstyled">
+              <li><i class="bi bi-cup-hot me-2"></i>Desayuno buffet</li>
+              <li><i class="bi bi-calendar2-check me-2"></i>Late checkout</li>
+              <li><i class="bi bi-door-open me-2"></i>Área de estar</li>
+              <li><i class="bi bi-cash-stack me-2"></i>Máquina de café</li>
+            </ul>
+            <h6 class="mt-2">Políticas</h6>
+            <ul class="small mb-0">
+              <li>Early check-in sujeto a disponibilidad</li>
+              <li>Depósito reembolsable</li>
+              <li>Cancelación gratis hasta 48 h</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button class="btn btn-reservar" data-room="Suite Ejecutiva" data-price="350">Reservar — S/ 350</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalDeluxe" tabindex="-1" aria-labelledby="modalDeluxeLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 id="modalDeluxeLabel" class="modal-title">Deluxe Familiar — S/ 280</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div id="carouselDeluxe" class="carousel slide mb-3">
+              <div class="carousel-inner rounded">
+                <div class="carousel-item active"><img src="assets/img/rooms/deluxe_1.jpg" class="d-block w-100" alt="Deluxe familiar 1"></div>
+                <div class="carousel-item"><img src="assets/img/rooms/deluxe_2.jpg" class="d-block w-100" alt="Deluxe familiar 2"></div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselDeluxe" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselDeluxe" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+            </div>
+            <h6>Comodidades</h6>
+            <ul class="feature-list list-unstyled">
+              <li><i class="bi bi-people me-2"></i>Configuración familiar</li>
+              <li><i class="bi bi-egg-fried me-2"></i>Desayuno infantil gratis</li>
+              <li><i class="bi bi-tv me-2"></i>Smart TV</li>
+              <li><i class="bi bi-wifi me-2"></i>WiFi gratis</li>
+            </ul>
+            <h6 class="mt-2">Políticas</h6>
+            <ul class="small mb-0">
+              <li>Máx. 2 niños gratis (hasta 8 años)</li>
+              <li>Cama extra con costo</li>
+              <li>Cancelación según tarifa</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button class="btn btn-reservar" data-room="Deluxe Familiar" data-price="280">Reservar — S/ 280</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalPanoramica" tabindex="-1" aria-labelledby="modalPanoramicaLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 id="modalPanoramicaLabel" class="modal-title">Suite Panorámica — S/ 420</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div id="carouselPanoramica" class="carousel slide mb-3">
+              <div class="carousel-inner rounded">
+                <div class="carousel-item active"><img src="assets/img/rooms/panoramica_1.jpg" class="d-block w-100" alt="Suite panorámica jacuzzi"></div>
+                <div class="carousel-item"><img src="assets/img/rooms/panoramica_2.jpg" class="d-block w-100" alt="Vista 180 grados"></div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselPanoramica" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselPanoramica" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+            </div>
+            <h6>Comodidades</h6>
+            <ul class="feature-list list-unstyled">
+              <li><i class="bi bi-water me-2"></i>Jacuzzi privado</li>
+              <li><i class="bi bi-binoculars me-2"></i>Vista 180°</li>
+              <li><i class="bi bi-cup-hot me-2"></i>Room service 24h</li>
+              <li><i class="bi bi-lock me-2"></i>Privacidad premium</li>
+            </ul>
+            <h6 class="mt-2">Políticas</h6>
+            <ul class="small mb-0">
+              <li>Reserva anticipada recomendada</li>
+              <li>Depósito parcial requerido</li>
+              <li>Cancelación según tarifa</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button class="btn btn-reservar" data-room="Suite Panorámica" data-price="420">Reservar — S/ 420</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalEconomica" tabindex="-1" aria-labelledby="modalEconomicaLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 id="modalEconomicaLabel" class="modal-title">Habitación Económica — S/ 120</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div id="carouselEconomica" class="carousel slide mb-3">
+              <div class="carousel-inner rounded">
+                <div class="carousel-item active"><img src="assets/img/rooms/economica_1.jpg" class="d-block w-100" alt="Habitación económica cómoda"></div>
+                <div class="carousel-item"><img src="assets/img/rooms/economica_2.jpg" class="d-block w-100" alt="Detalle habitación económica"></div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselEconomica" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselEconomica" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+            </div>
+            <h6>Comodidades</h6>
+            <ul class="feature-list list-unstyled">
+              <li><i class="bi bi-wifi me-2"></i>WiFi</li>
+              <li><i class="bi bi-lightning me-2"></i>Conexión rápida</li>
+              <li><i class="bi bi-shower me-2"></i>Baño privado</li>
+              <li><i class="bi bi-emoji-smile me-2"></i>Excelente relación calidad/precio</li>
+            </ul>
+            <h6 class="mt-2">Políticas</h6>
+            <ul class="small mb-0">
+              <li>Check-in 14:00 • Check-out 12:00</li>
+              <li>Pago al check-in</li>
+              <li>Cancelación según tarifa</li>
+            </ul>
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button class="btn btn-reservar" data-room="Habitación Económica" data-price="120">Reservar — S/ 120</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="contacto" class="container" aria-labelledby="contactoTitle">
+      <div class="section-title">
+        <div class="bar" aria-hidden="true"></div>
+        <h2 id="contactoTitle">Contacto & Ubicación</h2>
+      </div>
+      <div class="row g-4 align-items-stretch">
+        <div class="col-12 col-lg-6">
+          <div class="map-wrapper ratio ratio-4x3" role="region" aria-label="Mapa del hotel">
+            <iframe title="Mapa Hotel Gran Andina" src="https://www.google.com/maps?q=Hotel%20Gran%20Andina&output=embed" loading="lazy" style="border:0" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <div class="p-3 p-md-4 bg-white h-100 shadow-sm rounded">
+            <h3 class="h6">Escríbenos</h3>
+            <form id="contactForm" aria-label="Formulario de contacto">
+              <div class="mb-3">
+                <label for="c-nombre" class="form-label">Nombre</label>
+                <input id="c-nombre" type="text" class="form-control" placeholder="Tu nombre">
+              </div>
+              <div class="mb-3">
+                <label for="c-email" class="form-label">Correo</label>
+                <input id="c-email" type="email" class="form-control" placeholder="tucorreo@mail.com">
+              </div>
+              <div class="mb-3">
+                <label for="c-msg" class="form-label">Mensaje</label>
+                <textarea id="c-msg" class="form-control" rows="3" placeholder="¿Cómo podemos ayudarte?"></textarea>
+              </div>
+              <button type="button" id="sendContact" class="btn btn-primary">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-5">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <p class="mb-2 mb-md-0">&copy; <span id="year"></span> Hotel Gran Andina</p>
+      <a href="#inicio" class="link-light">Volver arriba</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
